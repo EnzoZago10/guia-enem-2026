@@ -1,0 +1,42 @@
+{
+  "2024": {
+    "questions": 180,
+    "diagnostics": {
+      "1": {
+        "markers": 95,
+        "unique": 90,
+        "answers": 90
+      },
+      "2": {
+        "markers": 90,
+        "unique": 90,
+        "answers": 90
+      }
+    },
+    "placeholderAlternatives": 14,
+    "annulled": [
+      129
+    ]
+  },
+  "2025": {
+    "questions": 180,
+    "diagnostics": {
+      "1": {
+        "markers": 95,
+        "unique": 90,
+        "answers": 90
+      },
+      "2": {
+        "markers": 90,
+        "unique": 90,
+        "answers": 90
+      }
+    },
+    "placeholderAlternatives": 10,
+    "annulled": [
+      123,
+      132,
+      174
+    ]
+  }
+}

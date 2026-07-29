@@ -1,0 +1,256 @@
+-- ==================================================
+-- GUIA ENEM 2026
+-- React Native + Expo SDK 56 + TypeScript
+-- ==================================================
+
+
+-- Configuração global do Git
+-- Executar apenas uma vez no computador
+
+git config --global user.name "EnzoZago10"
+git config --global user.email "enzozago2010@gmail.com"
+
+-- Conferir configuração
+
+git config --global user.name
+git config --global user.email
+
+
+-- ==================================================
+-- ENTRAR NO PROJETO
+-- ==================================================
+
+cd "C:\Users\Suzana\Desktop\Projetos\Escola\Dispositivos Moveis\Testando Copilot\enem-guia-2026-v5"
+
+
+-- ==================================================
+-- INSTALAÇÃO INICIAL
+-- ==================================================
+
+npm install
+
+-- Corrigir e alinhar dependências com o Expo SDK 56
+
+npx expo install --fix
+
+-- Validar dependências e configuração do Expo
+
+npx expo-doctor
+
+-- Validar o TypeScript sem gerar arquivos
+
+npx tsc --noEmit
+
+
+-- ==================================================
+-- EXECUTAR O PROJETO
+-- ==================================================
+
+-- Iniciar normalmente
+
+npx expo start
+
+-- Iniciar limpando o cache do Metro
+
+npx expo start --clear
+
+-- Abrir no Android
+-- Necessita Android SDK e emulador configurados
+
+npx expo start --android
+
+-- Abrir no navegador
+
+npx expo start --web
+
+
+-- ==================================================
+-- ESTRUTURA DE DADOS
+-- ==================================================
+
+-- Provas locais e disponíveis offline
+
+src/data/enem-2024.json
+src/data/enem-2025.json
+
+-- Provas de 2009 a 2023
+
+API: https://api.enem.dev/v1
+
+-- As provas antigas são armazenadas em cache
+-- depois da primeira abertura.
+
+
+-- ==================================================
+-- INICIALIZAR O GIT NO PROJETO
+-- ==================================================
+
+git init -b main
+
+-- Verificar arquivos antes de adicionar
+
+git status
+
+-- Adicionar todos os arquivos permitidos pelo .gitignore
+
+git add .
+
+-- Criar primeiro commit
+
+git commit -m "feat: adiciona Guia ENEM 2026 com provas de 2009 a 2025"
+
+
+-- ==================================================
+-- CONECTAR AO GITHUB
+-- ==================================================
+
+-- Substituir SEU_USUARIO pelo usuário real do GitHub
+
+git remote add origin https://github.com/EnzoZago10/guia-enem-2026.git
+
+-- Conferir o repositório remoto
+
+git remote -v
+
+-- Enviar o projeto pela primeira vez
+
+git push -u origin main
+
+
+-- ==================================================
+-- ROTINA DE CADA AULA
+-- ==================================================
+
+-- Entrar na pasta
+
+cd "C:\Users\Suzana\Desktop\Projetos\Escola\Dispositivos Moveis\Testando Copilot\enem-guia-2026-v5"
+
+-- Baixar alterações do GitHub antes de começar
+
+git pull
+
+-- Instalar dependências caso o package.json tenha mudado
+
+npm install
+
+-- Iniciar o projeto
+
+npx expo start --clear
+
+
+-- ==================================================
+-- SALVAR ALTERAÇÕES NO GITHUB
+-- ==================================================
+
+-- Ver o que foi alterado
+
+git status
+
+-- Adicionar alterações
+
+git add .
+
+-- Criar commit
+
+git commit -m "feat: descreva aqui a alteração"
+
+-- Enviar para o GitHub
+
+git push
+
+
+-- ==================================================
+-- EXEMPLOS DE COMMITS
+-- ==================================================
+
+git commit -m "feat: adiciona nova funcionalidade"
+git commit -m "fix: corrige carregamento das provas"
+git commit -m "style: melhora interface do aplicativo"
+git commit -m "docs: atualiza documentação"
+git commit -m "refactor: reorganiza estrutura do código"
+git commit -m "chore: atualiza dependências"
+
+
+-- ==================================================
+-- RESTAURAR O PROJETO APÓS CLONAR
+-- ==================================================
+
+-- Clonar o repositório
+
+git clone https://github.com/EnzoZago10/guia-enem-2026.git
+
+-- Entrar na pasta clonada
+
+cd guia-enem-2026
+
+-- Instalar dependências
+
+npm install
+
+-- Ajustar dependências para o Expo SDK instalado
+
+npx expo install --fix
+
+-- Validar o projeto
+
+npx tsc --noEmit
+npx expo-doctor
+
+-- Iniciar
+
+npx expo start --clear
+
+
+-- ==================================================
+-- CORRIGIR URL DO REPOSITÓRIO
+-- ==================================================
+
+-- Usar somente se o origin estiver apontando para o endereço errado
+
+git remote -v
+
+git remote set-url origin https://github.com/SEU_USUARIO/guia-enem-2026.git
+
+git remote -v
+
+
+-- ==================================================
+-- DESFAZER ARQUIVOS ADICIONADOS AO STAGE
+-- ==================================================
+
+-- Remove os arquivos do stage, mas mantém as alterações
+
+git restore --staged .
+
+
+-- ==================================================
+-- VER HISTÓRICO DE COMMITS
+-- ==================================================
+
+git log --oneline
+
+
+-- ==================================================
+-- VER A BRANCH ATUAL
+-- ==================================================
+
+git branch
+
+-- Garantir que a branch principal se chama main
+
+git branch -M main
+
+
+-- ==================================================
+-- OBSERVAÇÕES
+-- ==================================================
+
+-- Não enviar a pasta node_modules.
+-- Não enviar a pasta .expo.
+-- Não enviar arquivos .env com senhas ou tokens.
+-- Não enviar App.tsx.bak-v5.
+-- O npm install restaura node_modules após clonar.
+-- O projeto utiliza Expo SDK 56.
+-- O projeto utiliza React Native e TypeScript.
+-- As provas de 2024 e 2025 fazem parte do projeto.
+-- As provas de 2009 a 2023 são carregadas pela API enem.dev.
